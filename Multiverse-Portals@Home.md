@@ -14,8 +14,8 @@
 
 ## 基本編
 
- * Installing [[Multiverse-Portals|Installing-Portals]]
- * A [[Basic portal tutorial]]
+ * [[Multiverse-Portals|Installing-Portals]]のインストール
+ * [[基本的なポータルのチュートリアル|Basic portal tutorial]]
 
 ## 上級編
 
